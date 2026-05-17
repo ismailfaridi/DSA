@@ -33,6 +33,7 @@ Playlists:
 | [0058-length-of-last-word](https://github.com/ismailfaridi/DSA/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/ismailfaridi/DSA/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/ismailfaridi/DSA/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/ismailfaridi/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/ismailfaridi/DSA/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0686-repeated-string-match](https://github.com/ismailfaridi/DSA/tree/master/0686-repeated-string-match) |
 | [2032-largest-odd-number-in-string](https://github.com/ismailfaridi/DSA/tree/master/2032-largest-odd-number-in-string) |
@@ -50,6 +51,7 @@ Playlists:
 | [0141-linked-list-cycle](https://github.com/ismailfaridi/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ismailfaridi/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0242-valid-anagram](https://github.com/ismailfaridi/DSA/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/ismailfaridi/DSA/tree/master/0387-first-unique-character-in-a-string) |
 ## Sorting
 |  |
 | ------- |
@@ -180,4 +182,12 @@ Playlists:
 | [0682-baseball-game](https://github.com/ismailfaridi/DSA/tree/master/0682-baseball-game) |
 | [0983-validate-stack-sequences](https://github.com/ismailfaridi/DSA/tree/master/0983-validate-stack-sequences) |
 | [2800-minimum-string-length-after-removing-substrings](https://github.com/ismailfaridi/DSA/tree/master/2800-minimum-string-length-after-removing-substrings) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/ismailfaridi/DSA/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/ismailfaridi/DSA/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
