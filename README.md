@@ -80,6 +80,7 @@ Playlists:
 | [0907-koko-eating-bananas](https://github.com/ismailfaridi/DSA/tree/master/0907-koko-eating-bananas) |
 | [0983-validate-stack-sequences](https://github.com/ismailfaridi/DSA/tree/master/0983-validate-stack-sequences) |
 | [1046-max-consecutive-ones-iii](https://github.com/ismailfaridi/DSA/tree/master/1046-max-consecutive-ones-iii) |
+| [1802-number-of-students-unable-to-eat-lunch](https://github.com/ismailfaridi/DSA/tree/master/1802-number-of-students-unable-to-eat-lunch) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/ismailfaridi/DSA/tree/master/1878-check-if-array-is-sorted-and-rotated) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/ismailfaridi/DSA/tree/master/2271-rearrange-array-elements-by-sign) |
 ## Trie
@@ -132,6 +133,7 @@ Playlists:
 | [0054-spiral-matrix](https://github.com/ismailfaridi/DSA/tree/master/0054-spiral-matrix) |
 | [0682-baseball-game](https://github.com/ismailfaridi/DSA/tree/master/0682-baseball-game) |
 | [0983-validate-stack-sequences](https://github.com/ismailfaridi/DSA/tree/master/0983-validate-stack-sequences) |
+| [1802-number-of-students-unable-to-eat-lunch](https://github.com/ismailfaridi/DSA/tree/master/1802-number-of-students-unable-to-eat-lunch) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/ismailfaridi/DSA/tree/master/2271-rearrange-array-elements-by-sign) |
 | [2800-minimum-string-length-after-removing-substrings](https://github.com/ismailfaridi/DSA/tree/master/2800-minimum-string-length-after-removing-substrings) |
 ## Union-Find
@@ -181,11 +183,13 @@ Playlists:
 | [0234-palindrome-linked-list](https://github.com/ismailfaridi/DSA/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/ismailfaridi/DSA/tree/master/0682-baseball-game) |
 | [0983-validate-stack-sequences](https://github.com/ismailfaridi/DSA/tree/master/0983-validate-stack-sequences) |
+| [1802-number-of-students-unable-to-eat-lunch](https://github.com/ismailfaridi/DSA/tree/master/1802-number-of-students-unable-to-eat-lunch) |
 | [2800-minimum-string-length-after-removing-substrings](https://github.com/ismailfaridi/DSA/tree/master/2800-minimum-string-length-after-removing-substrings) |
 ## Queue
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/ismailfaridi/DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [1802-number-of-students-unable-to-eat-lunch](https://github.com/ismailfaridi/DSA/tree/master/1802-number-of-students-unable-to-eat-lunch) |
 ## Counting
 |  |
 | ------- |
